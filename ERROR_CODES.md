@@ -1463,7 +1463,7 @@ func getUserMessage(err ebmlib.ValidationError) string {
 ---
 
 **For more information:**
-- User Guide: See `docs/USER_GUIDE.md`
-- Architecture: See `docs/ARCHITECTURE.md`
-- EPUB Specification: `docs/specs/ebm-lib-EPUB-SPEC.md`
-- PDF Specification: `docs/specs/ebm-lib-PDF-SPEC.md`
+- User Guide: [docs/USER_GUIDE.md](USER_GUIDE.md)
+- Architecture: [docs/ARCHITECTURE.md](ARCHITECTURE.md)
+- EPUB Specification: [docs/specs/ebm-lib-EPUB-SPEC.md](specs/ebm-lib-EPUB-SPEC.md)
+- PDF Specification: [docs/specs/ebm-lib-PDF-SPEC.md](specs/ebm-lib-PDF-SPEC.md)

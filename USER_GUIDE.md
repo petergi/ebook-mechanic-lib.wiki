@@ -39,7 +39,7 @@ ebm-lib is a comprehensive Go library for validating and repairing EPUB 3.x and 
 ### Installation
 
 ```bash
-go get github.com/example/project/pkg/ebmlib
+go get github.com/petergi/ebook-mechanic-lib/pkg/ebmlib
 ```
 
 ### CLI Quick Start
@@ -72,7 +72,7 @@ package main
 import (
     "fmt"
     "log"
-    "github.com/example/project/pkg/ebmlib"
+    "github.com/petergi/ebook-mechanic-lib/pkg/ebmlib"
 )
 
 func main() {
@@ -178,7 +178,7 @@ if result.Success {
 import (
     "context"
     "time"
-    "github.com/example/project/pkg/ebmlib"
+    "github.com/petergi/ebook-mechanic-lib/pkg/ebmlib"
 )
 
 // Basic validation
@@ -1084,7 +1084,7 @@ options := &ebmlib.ReportOptions{
 ---
 
 **For more information:**
-- API Documentation: See `pkg/ebmlib/doc.go`
-- Architecture: See `docs/ARCHITECTURE.md`
-- Error Codes: See `docs/ERROR_CODES.md`
-- Examples: See `examples/` directory
+- API Documentation: [pkg/ebmlib/doc.go](../pkg/ebmlib/doc.go)
+- Architecture: [docs/ARCHITECTURE.md](ARCHITECTURE.md)
+- Error Codes: [docs/ERROR_CODES.md](ERROR_CODES.md)
+- Examples: [examples/](../examples/)
