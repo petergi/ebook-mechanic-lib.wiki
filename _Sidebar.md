@@ -6,7 +6,7 @@
 * **[Error Codes](ERROR_CODES)** - Validation and repair codes
 
 ### Architecture
-* **[Architecture](Architecture)** - System design
+* **[Architecture](ARCHITECTURE)** - System design
 * **[ADR Index](ADR-Index)** - Architecture Decision Records
 
 ### Validation and Repair
