@@ -151,11 +151,3 @@ Common types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `perf`, `ci`, 
 
 ---
 *This specification serves as the primary requirements document for the ebm-lib project. All implementation must align with this document and the referenced local spec files.*
-
----
-
-**Related documentation:**
-- Architecture: [docs/ARCHITECTURE.md](ARCHITECTURE.md)
-- User Guide: [docs/USER_GUIDE.md](USER_GUIDE.md)
-- EPUB Spec: [docs/specs/ebm-lib-EPUB-SPEC.md](specs/ebm-lib-EPUB-SPEC.md)
-- PDF Spec: [docs/specs/ebm-lib-PDF-SPEC.md](specs/ebm-lib-PDF-SPEC.md)

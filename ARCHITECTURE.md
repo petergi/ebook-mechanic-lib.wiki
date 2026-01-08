@@ -1123,7 +1123,7 @@ testdata/
 ---
 
 **For more information:**
-- User Guide: [docs/USER_GUIDE.md](USER_GUIDE.md)
-- Error Codes: [docs/ERROR_CODES.md](ERROR_CODES.md)
-- API Documentation: [pkg/ebmlib/doc.go](../pkg/ebmlib/doc.go)
-- Specifications: [docs/SPEC.md](SPEC.md)
+- User Guide: `docs/USER_GUIDE.md`
+- Error Codes: `docs/ERROR_CODES.md`
+- API Documentation: `pkg/ebmlib/doc.go`
+- Specifications: `docs/SPEC.md`
